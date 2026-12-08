@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <!-- Viewport configuration for responsive layout across mobile, tablet, and desktop -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Francis Matthew Gamboa Adriano — Computer Engineering, Automation &amp; Media</title>
+  <meta
+    name="description"
+    content="Portfolio of Francis Matthew Gamboa Adriano, a BS Computer Engineering student at De La Salle University (Expected 2028) based in Manila, Philippines, bridging software/workflow automation with multimedia, broadcasting, and brand communication."
+  />
+
+  <!-- Load Inter and Newsreader/Georgia-compatible pairing via Google Fonts with clean system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+            serif: ['Newsreader', 'Georgia', 'Times New Roman', 'serif'],
+          },
+          colors: {
+            navy: {
+              950: '#0b1526',
+              900: '#10203a',
+              800: '#182f52',
+              700: '#23416e',
+            },
+            slatex: {
+              50: '#f8fafc',
+              100: '#f1f5f9',
+              200: '#e2e8f0',
+              300: '#cbd5e1',
+              600: '#475569',
+              700: '#334155',
+              800: '#1e293b',
+            },
+            accent: {
+              600: '#1d4ed8',
+              700: '#1e40af',
+              50: '#eff6ff',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Subtle editorial polish and accessible focus rings */
+    :focus-visible {
+      outline: 2px solid #1d4ed8;
+      outline-offset: 2px;
+      border-radius: 6px;
+    }
+    .card-hover {
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px -12px rgba(16, 32, 58, 0.16);
+      border-color: #94a3b8;
+    }
+  </style>
+</head>
+<body class="bg-slatex-50 text-slatex-800 font-sans antialiased selection:bg-accent-50 selection:text-navy-900">
+  <!-- Skip link for keyboard and screen-reader accessibility -->
+  <a
+    href="#main-content"
+    class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-navy-900 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg focus:text-sm focus:font-medium"
+  >
+    Skip to main content
+  </a>
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slatex-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Brand / Name -->
+        <a href="#top" class="flex items-center gap-3 min-w-0">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-navy-900 text-white font-semibold text-sm tracking-tight shrink-0">
+            FA
+          </span>
+          <div class="truncate">
+            <span class="block text-sm sm:text-base font-semibold text-navy-950 truncate">
+              Francis Matthew G. Adriano
+            </span>
+            <span class="hidden sm:block text-xs text-slatex-600 truncate">
+              BS Computer Engineering · DLSU (Expected 2028)
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-1 lg:gap-2">
+          <a href="#projects" class="px-3 py-2 rounded-lg text-sm font-medium text-slatex-700 hover:text-navy-950 hover:bg-slatex-100 transition">
+            Projects
+          </a>
+          <a href="#experience" class="px-3 py-2 rounded-lg text-sm font-medium text-slatex-700 hover:text-navy-950 hover:bg-slatex-100 transition">
+            Experience &amp; Leadership
+          </a>
+          <a href="#skills-education" class="px-3 py-2 rounded-lg text-sm font-medium text-slatex-700 hover:text-navy-950 hover:bg-slatex-100 transition">
+            Skills &amp; Education
+          </a>
+          <a href="#contact" class="ml-1 px-4 py-2 rounded-lg text-sm font-semibold bg-navy-900 text-white hover:bg-navy-800 transition">
+            Contact
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Toggle navigation menu"
+          class="md:hidden inline-flex items-center justify-center p-2.5 rounded-lg text-slatex-700 hover:text-navy-950 hover:bg-slatex-100 transition"
+        >
+          <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-nav" aria-label="Mobile Navigation" class="md:hidden hidden pb-4 pt-2 border-t border-slatex-100 space-y-1">
+        <a href="#projects" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slatex-700 hover:text-navy-950 hover:bg-slatex-100">
+          Projects
+        </a>
+        <a href="#experience" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slatex-700 hover:text-navy-950 hover:bg-slatex-100">
+          Experience &amp; Leadership
+        </a>
+        <a href="#skills-education" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slatex-700 hover:text-navy-950 hover:bg-slatex-100">
+          Skills &amp; Education
+        </a>
+        <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-semibold bg-navy-900 text-white hover:bg-navy-800 text-center mt-2">
+          Contact &amp; Connect
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="w-full">
+    <!-- Hero Section -->
+    <section id="top" class="bg-white border-b border-slatex-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Left Value Proposition & CTAs -->
+          <div class="lg:col-span-8 space-y-6">
+            <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1.5 rounded-full bg-accent-50 border border-blue-200 text-accent-700 text-xs sm:text-sm font-medium">
+              <span>Manila, Philippines</span>
+              <span aria-hidden="true">•</span>
+              <span>BS Computer Engineering @ DLSU (Expected 2028)</span>
+            </div>
+
+            <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-navy-950 tracking-tight leading-tight">
+              Practical software &amp; workflow automation paired with clear communication and media.
+            </h1>
+
+            <p class="text-base sm:text-lg text-slatex-700 leading-relaxed max-w-3xl">
+              I’m <strong class="font-semibold text-navy-950">Francis Matthew Gamboa Adriano</strong>, a Computer Engineering student at De La Salle University building offline-first web tools, real-time bots, and user-centered applications—while bringing live hosting, show flowgramming, brand content production, and stakeholder coordination from Samsung Galaxy Campus PH, DLSU Radio: Green Giant FM, and the 79th Engineering College Government.
+            </p>
+
+            <!-- Primary & Secondary Calls to Action -->
+            <div class="flex flex-col sm:flex-row sm:flex-wrap gap-3 pt-1">
+              <a
+                href="#projects"
+                class="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-navy-900 text-white text-sm font-semibold hover:bg-navy-800 transition shadow-sm"
+              >
+                Explore Projects
+              </a>
+              <a
+                href="#contact"
+                class="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-white text-navy-950 border border-slatex-300 text-sm font-semibold hover:bg-slatex-100 transition"
+              >
+                Get in Touch
+              </a>
+              <a
+                href="#skills-education"
+                class="inline-flex items-center justify-center px-5 py-3 rounded-xl text-slatex-700 hover:text-navy-950 hover:bg-slatex-100 text-sm font-medium transition"
+              >
+                View Skills &amp; Education
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Snapshot / Portrait Card -->
+          <div class="lg:col-span-4">
+            <div class="rounded-2xl bg-slatex-50 border border-slatex-200 p-5 sm:p-6 space-y-5">
+              <div class="flex items-center gap-4">
+                <img
+                  src="https://placehold.co/160x160/10203a/ffffff?text=FMA"
+                  onerror="this.onerror=null;this.src='https://placehold.co/160x160/10203a/ffffff?text=Francis';"
+                  alt="Francis Matthew Gamboa Adriano monogram portrait placeholder"
+                  class="w-16 h-16 sm:w-20 sm:h-20 rounded-xl object-cover border border-slatex-200 shrink-0"
+                />
+                <div class="min-w-0">
+                  <p class="text-base font-semibold text-navy-950 truncate">Francis Matthew G. Adriano</p>
+                  <p class="text-xs sm:text-sm text-slatex-600 leading-snug">
+                    Software &amp; Automation · Brand, Radio &amp; Multimedia
+                  </p>
+                </div>
+              </div>
+
+              <dl class="grid grid-cols-2 gap-3 pt-2 border-t border-slatex-200 text-sm">
+                <div class="rounded-xl bg-white p-3 border border-slatex-200/80">
+                  <dt class="text-xs text-slatex-600">Featured App</dt>
+                  <dd class="font-semibold text-navy-950 mt-0.5">88+ Sites Tracker</dd>
+                </div>
+                <div class="rounded-xl bg-white p-3 border border-slatex-200/80">
+                  <dt class="text-xs text-slatex-600">College Radio</dt>
+                  <dd class="font-semibold text-navy-950 mt-0.5">Green Giant FM Top 20</dd>
+                </div>
+                <div class="rounded-xl bg-white p-3 border border-slatex-200/80">
+                  <dt class="text-xs text-slatex-600">Brand Ambassadorship</dt>
+                  <dd class="font-semibold text-navy-950 mt-0.5">Samsung Campus PH</dd>
+                </div>
+                <div class="rounded-xl bg-white p-3 border border-slatex-200/80">
+                  <dt class="text-xs text-slatex-600">AI &amp; Dev Stack</dt>
+                  <dd class="font-semibold text-navy-950 mt-0.5">Gemini AI &amp; Claude</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filterable Projects Section -->
+    <section id="projects" class="py-14 sm:py-18 lg:py-20 border-b border-slatex-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-accent-700">Selected Work</p>
+            <h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-semibold text-navy-950 mt-1">
+              Projects &amp; Built Systems
+            </h2>
+            <p class="text-sm sm:text-base text-slatex-600 mt-2 max-w-2xl">
+              Practical applications, real-time market automation, desktop GUIs, and responsive web templates built for usability and reliability.
+            </p>
+          </div>
+
+          <!-- Category Filter Controls -->
+          <div role="group" aria-label="Filter projects by category" class="flex flex-wrap gap-2">
+            <button
+              type="button"
+              data-filter="all"
+              aria-pressed="true"
+              class="filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-navy-900 text-white transition"
+            >
+              All Projects (5)
+            </button>
+            <button
+              type="button"
+              data-filter="workflow"
+              aria-pressed="false"
+              class="filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-white text-slatex-700 border border-slatex-300 hover:bg-slatex-100 transition"
+            >
+              Workflow &amp; Automation
+            </button>
+            <button
+              type="button"
+              data-filter="web"
+              aria-pressed="false"
+              class="filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-white text-slatex-700 border border-slatex-300 hover:bg-slatex-100 transition"
+            >
+              Web &amp; UI
+            </button>
+            <button
+              type="button"
+              data-filter="desktop"
+              aria-pressed="false"
+              class="filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-white text-slatex-700 border border-slatex-300 hover:bg-slatex-100 transition"
+            >
+              Desktop &amp; Simulation
+            </button>
+          </div>
+        </div>
+
+        <!-- Projects Grid -->
+        <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- 1. Land Acquisition Tracker -->
+          <article
+            data-categories="workflow web"
+            class="project-card card-hover rounded-2xl bg-white border border-slatex-200 p-6 flex flex-col justify-between md:col-span-2 lg:col-span-2"
+          >
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span class="inline-flex items-center px-2.5 py-1 rounded-md text-xs font-semibold bg-accent-50 text-accent-700">
+                  Lead Developer · Nov 2026 – Present
+                </span>
+                <span class="text-xs font-medium text-slatex-600">Offline-First Web App</span>
+              </div>
+              <h3 class="text-xl font-semibold text-navy-950">Land Acquisition Tracker</h3>
+              <p class="text-sm sm:text-base text-slatex-700 mt-2 leading-relaxed">
+                Designed and built an offline-capable web app replacing a manual Excel workflow for tracking 88+ priority real estate sites, featuring an Excel-style overview page and a dedicated detail page per site.
+              </p>
+              <ul class="mt-4 space-y-2 text-sm text-slatex-700 list-disc pl-5">
+                <li>Implemented search, sorting, category filters, a 10-step acquisition progress tracker with a documents checklist, per-site file attachments, and per-site export of full details.</li>
+                <li>Built reusable templates across client portfolios with automatic local storage saving for reliable use on MacBook and iPhone without an internet connection, tailored for non-technical users.</li>
+              </ul>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-5 mt-5 border-t border-slatex-100">
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Offline-First</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">localStorage</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Excel-to-App Workflow</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">User-Centered Design</span>
+            </div>
+          </article>
+
+          <!-- 2. AI Sniper Bot -->
+          <article
+            data-categories="workflow"
+            class="project-card card-hover rounded-2xl bg-white border border-slatex-200 p-6 flex flex-col justify-between"
+          >
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span class="inline-flex items-center px-2.5 py-1 rounded-md text-xs font-semibold bg-slatex-100 text-navy-950">
+                  Lead Developer · Mar – Apr 2026
+                </span>
+                <span class="text-xs font-medium text-slatex-600">Discord Trading Bot</span>
+              </div>
+              <h3 class="text-lg font-semibold text-navy-950">AI Sniper Bot</h3>
+              <p class="text-sm text-slatex-700 mt-2 leading-relaxed">
+                Programmed and deployed an automated market-scanning bot using Node.js and Python to monitor volatile cryptocurrency markets.
+              </p>
+              <ul class="mt-3 space-y-2 text-sm text-slatex-700 list-disc pl-5">
+                <li>Engineered API integrations to scan BTC and SOL spot and futures markets in real time, broadcasting programmatic technical alerts directly to a Discord server.</li>
+              </ul>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-5 mt-5 border-t border-slatex-100">
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Node.js</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Python</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Real-Time APIs</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Discord Bot</span>
+            </div>
+          </article>
+
+          <!-- 3. INUTS FOODS Website Template -->
+          <article
+            data-categories="web"
+            class="project-card card-hover rounded-2xl bg-white border border-slatex-200 p-6 flex flex-col justify-between"
+          >
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span class="inline-flex items-center px-2.5 py-1 rounded-md text-xs font-semibold bg-slatex-100 text-navy-950">
+                  Lead Developer · Mar – Apr 2026
+                </span>
+                <span class="text-xs font-medium text-slatex-600">E-Commerce Template</span>
+              </div>
+              <h3 class="text-lg font-semibold text-navy-950">INUTS FOODS Website Template</h3>
+              <p class="text-sm text-slatex-700 mt-2 leading-relaxed">
+                Designed and built a responsive e-commerce web template tailored for a specialty food brand using HTML5, CSS3, and JavaScript.
+              </p>
+              <ul class="mt-3 space-y-2 text-sm text-slatex-700 list-disc pl-5">
+                <li>Engineered an intuitive digital storefront featuring interactive product showcases, dynamic cart previews, and structured layout architecture to support user navigation and conversions.</li>
+              </ul>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-5 mt-5 border-t border-slatex-100">
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">HTML5</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">CSS3</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">JavaScript</span>
+            </div>
+          </article>
+
+          <!-- 4. Groove Web Application Template -->
+          <article
+            data-categories="web"
+            class="project-card card-hover rounded-2xl bg-white border border-slatex-200 p-6 flex flex-col justify-between"
+          >
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span class="inline-flex items-center px-2.5 py-1 rounded-md text-xs font-semibold bg-slatex-100 text-navy-950">
+                  Lead Developer · Mar – Apr 2026
+                </span>
+                <span class="text-xs font-medium text-slatex-600">Web App Template</span>
+              </div>
+              <h3 class="text-lg font-semibold text-navy-950">Groove Web Application Template</h3>
+              <p class="text-sm text-slate-700 mt-2 leading-relaxed">
+                Developed and deployed a modern, interactive web application template designed for digital experiences using React and Tailwind CSS.
+              </p>
+              <ul class="mt-3 space-y-2 text-sm text-slatex-700 list-disc pl-5">
+                <li>Implemented modular UI components, fluid animations, and mobile-first responsive layouts to maximize engagement and optimize page loading performance.</li>
+              </ul>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-5 mt-5 border-t border-slatex-100">
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">React</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Tailwind CSS</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Responsive UI</span>
+            </div>
+          </article>
+
+          <!-- 5. Expense Splitter Desktop Application -->
+          <article
+            data-categories="desktop workflow"
+            class="project-card card-hover rounded-2xl bg-white border border-slatex-200 p-6 flex flex-col justify-between"
+          >
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <span class="inline-flex items-center px-2.5 py-1 rounded-md text-xs font-semibold bg-slatex-100 text-navy-950">
+                  Lead Developer · Nov – Dec 2025
+                </span>
+                <span class="text-xs font-medium text-slatex-600">Java Swing &amp; MATLAB</span>
+              </div>
+              <h3 class="text-lg font-semibold text-navy-950">Expense Splitter Desktop Application</h3>
+              <p class="text-sm text-slatex-700 mt-2 leading-relaxed">
+                Designed and built a desktop GUI application in Java (Swing) for group expense tracking and bill splitting, featuring multi-panel navigation via CardLayout.
+              </p>
+              <ul class="mt-3 space-y-2 text-sm text-slatex-700 list-disc pl-5">
+                <li>Implemented equal and percentage-based uneven split logic with real-time validation, transaction history logging, and persistent file-based storage.</li>
+                <li>Ported the application to MATLAB App Designer, translating the UI and event-driven architecture into MATLAB's component and callback framework.</li>
+              </ul>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-5 mt-5 border-t border-slatex-100">
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Java (Swing)</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">MATLAB App Designer</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">GUI &amp; File Storage</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Campus Leadership Section -->
+    <section id="experience" class="py-14 sm:py-18 lg:py-20 bg-white border-b border-slatex-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-10">
+          <p class="text-xs font-semibold uppercase tracking-wider text-accent-700">Track Record</p>
+          <h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-semibold text-navy-950 mt-1">
+            Experience &amp; Campus Leadership
+          </h2>
+          <p class="text-sm sm:text-base text-slatex-600 mt-2">
+            Combining collegiate brand campaigns, freelance visual production, live college radio broadcasting, and student government service.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <!-- Left Column: Brand & Creative Experience -->
+          <div class="space-y-5">
+            <h3 class="text-sm font-semibold uppercase tracking-wider text-navy-900 border-b border-slatex-200 pb-2">
+              Brand &amp; Creative Experience
+            </h3>
+
+            <!-- Samsung Galaxy Campus PH -->
+            <article class="card-hover rounded-2xl bg-slatex-50 border border-slatex-200 p-6 space-y-3">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <div>
+                  <h4 class="text-lg font-semibold text-navy-950">Samsung Galaxy Campus PH</h4>
+                  <p class="text-sm font-medium text-accent-700">Student Brand Ambassador · Manila, Philippines</p>
+                </div>
+                <span class="text-xs font-semibold text-slatex-600 bg-white px-2.5 py-1 rounded-md border border-slatex-200">
+                  Aug 2025 – Aug 2026
+                </span>
+              </div>
+              <ul class="space-y-2 text-sm text-slatex-700 list-disc pl-5">
+                <li>Drove brand engagement and product ecosystem awareness across local collegiate networks as a selected student representative.</li>
+                <li>Conceptualized, scripted, and produced digital content and vlogs for official brand campaigns, including <em>Gemini Glow-Up</em> (October 2025), <em>Knox Naman!</em> (January 2026), and <em>Step Up Your A-Game</em> (April 2026).</li>
+                <li>Aligned local university promotional initiatives with corporate marketing guidelines using media editing and communication skills.</li>
+              </ul>
+            </article>
+
+            <!-- Freelance Multimedia Content Creator -->
+            <article class="card-hover rounded-2xl bg-slatex-50 border border-slatex-200 p-6 space-y-3">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <div>
+                  <h4 class="text-lg font-semibold text-navy-950">Freelance Multimedia Content Creator</h4>
+                  <p class="text-sm font-medium text-accent-700">Photographer &amp; Digital Artist · Manila, Philippines</p>
+                </div>
+                <span class="text-xs font-semibold text-slatex-600 bg-white px-2.5 py-1 rounded-md border border-slatex-200">
+                  Jan 2026 – Present
+                </span>
+              </div>
+              <ul class="space-y-2 text-sm text-slatex-700 list-disc pl-5">
+                <li>Deliver professional photography and digital post-production services—specializing in color grading, exposure editing, and digital compositing—for diverse client portfolios.</li>
+                <li>Design and manage a freelance web portfolio to showcase media assets, streamline client intake, and display freelance services.</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Right Column: Campus Broadcasting & Student Government -->
+          <div class="space-y-5">
+            <h3 class="text-sm font-semibold uppercase tracking-wider text-navy-900 border-b border-slatex-200 pb-2">
+              Campus Broadcasting &amp; Leadership
+            </h3>
+
+            <!-- DLSU Radio: Green Giant FM -->
+            <article class="card-hover rounded-2xl bg-slatex-50 border border-slatex-200 p-6 space-y-3">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <div>
+                  <h4 class="text-lg font-semibold text-navy-950">DLSU Radio: Green Giant FM</h4>
+                  <p class="text-sm font-medium text-accent-700">College Radio Finalist (Top 20) &amp; On-Air Host</p>
+                </div>
+                <span class="text-xs font-semibold text-slatex-600 bg-white px-2.5 py-1 rounded-md border border-slatex-200">
+                  Sep 2026 – Dec 2026 (1 Term)
+                </span>
+              </div>
+              <ul class="space-y-2 text-sm text-slatex-700 list-disc pl-5">
+                <li>Selected as one of 20 finalists for DLSU Radio: Green Giant FM during the September–December 2026 term.</li>
+                <li>Developed structured show flowgrams, delivered live on-air talk segments, and curated music selections tailored to show themes and listener experience.</li>
+              </ul>
+            </article>
+
+            <!-- 79th ENG IMC Creatives -->
+            <article class="card-hover rounded-2xl bg-slatex-50 border border-slatex-200 p-6 space-y-3">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <div>
+                  <h4 class="text-lg font-semibold text-navy-950">79th Engineering College Government (ENG), DLSU</h4>
+                  <p class="text-sm font-medium text-accent-700">IMC Creatives Team Member</p>
+                </div>
+                <span class="text-xs font-semibold text-slatex-600 bg-white px-2.5 py-1 rounded-md border border-slatex-200">
+                  Jan 2026 – Sep 2026
+                </span>
+              </div>
+              <ul class="space-y-2 text-sm text-slatex-700 list-disc pl-5">
+                <li>Collaborated with student government leaders to design, build, and distribute creative media assets and student service campaigns for the engineering college.</li>
+                <li>Streamlined communication between creative asset production teams and student services to ensure unified college-wide messaging.</li>
+              </ul>
+            </article>
+
+            <!-- 79th ENG Student Services Executive -->
+            <article class="card-hover rounded-2xl bg-slatex-50 border border-slatex-200 p-6 space-y-3">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <div>
+                  <h4 class="text-lg font-semibold text-navy-950">79th Engineering College Government (ENG), DLSU</h4>
+                  <p class="text-sm font-medium text-accent-700">Student Services Executive</p>
+                </div>
+                <span class="text-xs font-semibold text-slatex-600 bg-white px-2.5 py-1 rounded-md border border-slatex-200">
+                  Jan 2025 – Sep 2025
+                </span>
+              </div>
+              <ul class="space-y-2 text-sm text-slatex-700 list-disc pl-5">
+                <li>Served as a dedicated Student Services Executive within the 79th Engineering College Government, addressing student inquiries and concerns through online and face-to-face interactions to deliver prompt, effective assistance.</li>
+                <li>Acted as a primary liaison and advocate for the student body, voicing student perspectives and forwarding key concerns to higher administrative levels to ensure continuous support.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills, Education & Certifications Section -->
+    <section id="skills-education" class="py-14 sm:py-18 lg:py-20 border-b border-slatex-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-accent-700">Capabilities &amp; Background</p>
+          <h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-semibold text-navy-950 mt-1">
+            Skills, Education &amp; Certifications
+          </h2>
+        </div>
+
+        <!-- 5 Skill Groups Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Communication & Broadcasting -->
+          <div class="rounded-2xl bg-white border border-slatex-200 p-6">
+            <h3 class="text-base font-semibold text-navy-950 mb-3">Communication &amp; Broadcasting</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Live On-Air Hosting &amp; Talk Segments</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Public Speaking &amp; Persuasive Pitching</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Show Flowgramming &amp; Script Pacing</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Music Curation &amp; Audience Experience</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Campaign Messaging &amp; Brand Storytelling</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Client Intake &amp; Requirements Discovery</span>
+            </div>
+          </div>
+
+          <!-- Leadership & Collaboration -->
+          <div class="rounded-2xl bg-white border border-slatex-200 p-6">
+            <h3 class="text-base font-semibold text-navy-950 mb-3">Leadership &amp; Collaboration</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Cross-Functional Communication</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Team Leadership &amp; Mentorship</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Student Advocacy &amp; Concern Coordination</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">User-Centered Workflow Design</span>
+            </div>
+          </div>
+
+          <!-- Programming & Web Technologies -->
+          <div class="rounded-2xl bg-white border border-slatex-200 p-6">
+            <h3 class="text-base font-semibold text-navy-950 mb-3">Programming &amp; Web Technologies</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Java</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Python</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Node.js</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">JavaScript</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">C++</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">MATLAB</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">HTML5 &amp; CSS3</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">React</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Tailwind CSS</span>
+            </div>
+          </div>
+
+          <!-- Engineering & Product Capabilities -->
+          <div class="rounded-2xl bg-white border border-slatex-200 p-6 md:col-span-2 lg:col-span-1">
+            <h3 class="text-base font-semibold text-navy-950 mb-3">Engineering &amp; Product Capabilities</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Embedded Systems Design</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Systems Architecture</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Offline-First Web Apps</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Data Modeling &amp; Workflow Automation</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Spreadsheet-to-App Migration (Excel/XLSX)</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Numerical Methods (Trapezoidal, Simpson's 1/3 &amp; 3/8)</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Responsive &amp; Search/Sort/Filter UI</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Technical Analysis &amp; Technical Writing</span>
+            </div>
+          </div>
+
+          <!-- Tools, Media & Platforms -->
+          <div class="rounded-2xl bg-white border border-slatex-200 p-6 md:col-span-2 lg:col-span-2">
+            <h3 class="text-base font-semibold text-navy-950 mb-3">Tools, Media &amp; Platforms</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Git &amp; GitHub</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">VS Code</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Microsoft Excel</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">MetaTrader 5</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Exness</span>
+              <span class="px-2.5 py-1 rounded-md bg-accent-50 text-accent-700 text-xs font-semibold">Gemini AI</span>
+              <span class="px-2.5 py-1 rounded-md bg-accent-50 text-accent-700 text-xs font-semibold">Claude</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">AI-Assisted Development (Prompting, Debugging, Code Review)</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Adobe Lightroom</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Adobe Premiere Pro</span>
+              <span class="px-2.5 py-1 rounded-md bg-slatex-100 text-slatex-700 text-xs font-medium">Digital Compositing</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education & Certifications Two-Column Row -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <!-- Education -->
+          <div class="lg:col-span-7 rounded-2xl bg-white border border-slatex-200 p-6 space-y-6">
+            <h3 class="text-lg font-semibold text-navy-950">Education</h3>
+
+            <!-- DLSU -->
+            <div class="space-y-2">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <div>
+                  <p class="font-semibold text-navy-950">De La Salle University</p>
+                  <p class="text-sm text-slatex-700">Bachelor of Science in Computer Engineering · Manila, Philippines</p>
+                </div>
+                <span class="text-xs font-semibold text-slatex-600">Expected Graduation: 2028</span>
+              </div>
+              <p class="text-sm text-slatex-700 leading-relaxed">
+                <strong class="font-medium text-navy-950">Relevant Coursework:</strong> Object-Oriented Programming, Software Engineering, Embedded Systems, Network Architecture, Data Structures &amp; Algorithms.
+              </p>
+            </div>
+
+            <!-- OB Montessori -->
+            <div class="pt-5 border-t border-slatex-100 space-y-2.5">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <div>
+                  <p class="font-semibold text-navy-950">Operation Brotherhood (OB) Montessori Center</p>
+                  <p class="text-sm text-slatex-700">High School Diploma · Angeles City, Pampanga, Philippines</p>
+                </div>
+                <span class="text-xs font-semibold text-slatex-600">Aug 2018 – Jun 2024</span>
+              </div>
+              <ul class="space-y-2 text-sm text-slatex-700 list-disc pl-5 leading-relaxed">
+                <li><strong class="font-medium text-navy-950">Academic Achievement:</strong> Graduated with High School Academic Honors (Grade 12).</li>
+                <li><strong class="font-medium text-navy-950">Leadership &amp; Public Speaking:</strong> Spearheaded team strategy to win the inter-class debate on corporate SWOT analysis (Grade 11); awarded 3rd place in the school-wide Poetry and Public Speaking Competition (Grade 7).</li>
+                <li><strong class="font-medium text-navy-950">Performing Arts &amp; Production:</strong> Featured as the lead rapper in a major <em>Buwan ng Wika</em> theatrical spectacle directed by the late Floy Quintos, with choreography by the Ramon Obusan Folkloric Group (Grade 8).</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Certifications & Interests -->
+          <div class="lg:col-span-5 rounded-2xl bg-white border border-slatex-200 p-6 flex flex-col justify-between space-y-6">
+            <div class="space-y-4">
+              <h3 class="text-lg font-semibold text-navy-950">Certifications</h3>
+              <ul class="space-y-3.5 text-sm text-slatex-700">
+                <li class="p-3.5 rounded-xl bg-slatex-50 border border-slatex-200/80">
+                  <p class="font-semibold text-navy-950">MATLAB Onramp (MathWorks)</p>
+                  <p class="text-xs text-slatex-600 mt-0.5">September 25, 2026</p>
+                  <p class="text-xs sm:text-sm text-slatex-700 mt-1">
+                    Covers core MATLAB programming, vectorization, and interactive environment workflows.
+                  </p>
+                </li>
+                <li class="p-3.5 rounded-xl bg-slatex-50 border border-slatex-200/80">
+                  <p class="font-semibold text-navy-950">Discipleship 201 (D201)</p>
+                  <p class="text-xs text-slatex-600 mt-0.5">Hislife City Church, San Fernando, Pampanga · November 2023</p>
+                  <p class="text-xs sm:text-sm text-slatex-700 mt-1">
+                    Advanced leadership and mentorship training focused on spiritual multiplication, personal evangelism, and equipping Christian leaders to guide others in the faith.
+                  </p>
+                </li>
+                <li class="p-3.5 rounded-xl bg-slatex-50 border border-slatex-200/80">
+                  <p class="font-semibold text-navy-950">Christianity 101 (C101)</p>
+                  <p class="text-xs text-slatex-600 mt-0.5">Hislife City Church, San Fernando, Pampanga · July 2023</p>
+                  <p class="text-xs sm:text-sm text-slatex-700 mt-1">
+                    Comprehensive study exploring core Christian doctrines, theological frameworks, and foundational spiritual principles.
+                  </p>
+                </li>
+              </ul>
+            </div>
+
+            <div class="pt-4 border-t border-slatex-100">
+              <h4 class="text-xs font-semibold uppercase tracking-wider text-slatex-600 mb-2">
+                Interests &amp; Activities
+              </h4>
+              <p class="text-xs sm:text-sm text-slatex-700 leading-relaxed">
+                Building tools that replace manual workflows, AI-assisted systems and workflow automation, content creation, endurance running, regular gym training, pickleball and racket sports, strategy and sandbox gaming (Minecraft, Call of Duty Mobile, Mobile Legends: Bang Bang), and driving.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Connect Section -->
+    <section id="contact" class="py-14 sm:py-18 lg:py-20 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-10">
+          <p class="text-xs font-semibold uppercase tracking-wider text-accent-700">Connect</p>
+          <h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-semibold text-navy-950 mt-1">
+            Contact &amp; Inquiries
+          </h2>
+          <p class="text-sm sm:text-base text-slatex-600 mt-2">
+            Open to internships, software/workflow automation projects, user-centered tooling, and creative/brand communication collaborations.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <!-- Direct Contact Details & Copy Helpers -->
+          <div class="lg:col-span-5 rounded-2xl bg-slatex-50 border border-slatex-200 p-6 space-y-5">
+            <h3 class="text-base font-semibold text-navy-950">Direct Contact Details</h3>
+
+            <!-- Email Row -->
+            <div class="p-3.5 rounded-xl bg-white border border-slatex-200 flex items-center justify-between gap-3">
+              <div class="min-w-0">
+                <p class="text-xs text-slatex-600">Email</p>
+                <a id="contact-email" href="mailto:fmgadriano30@gmail.com" class="text-sm font-medium text-navy-950 hover:text-accent-700 break-all">
+                  fmgadriano30@gmail.com
+                </a>
+              </div>
+              <button
+                type="button"
+                data-copy-target="contact-email"
+                data-copy-label="Email"
+                class="copy-btn shrink-0 px-3 py-1.5 rounded-lg bg-slatex-100 hover:bg-slatex-200 text-navy-950 text-xs font-semibold transition"
+              >
+                Copy
+              </button>
+            </div>
+
+            <!-- Phone Row -->
+            <div class="p-3.5 rounded-xl bg-white border border-slatex-200 flex items-center justify-between gap-3">
+              <div class="min-w-0">
+                <p class="text-xs text-slatex-600">Phone / Mobile</p>
+                <a id="contact-phone" href="tel:+639088629599" class="text-sm font-medium text-navy-950 hover:text-accent-700">
+                  +63 908 862 9599
+                </a>
+              </div>
+              <button
+                type="button"
+                data-copy-target="contact-phone"
+                data-copy-label="Phone number"
+                class="copy-btn shrink-0 px-3 py-1.5 rounded-lg bg-slatex-100 hover:bg-slatex-200 text-navy-950 text-xs font-semibold transition"
+              >
+                Copy
+              </button>
+            </div>
+
+            <!-- GitHub Placeholder Row -->
+            <div class="p-3.5 rounded-xl bg-white border border-slatex-200 flex items-center justify-between gap-3">
+              <div class="min-w-0">
+                <p class="text-xs text-slatex-600">GitHub (Update Before Publishing)</p>
+                <span id="contact-github" class="text-sm font-medium text-slatex-700 break-all">
+                  [My GitHub Link]
+                </span>
+              </div>
+              <button
+                type="button"
+                data-copy-target="contact-github"
+                data-copy-label="GitHub link"
+                class="copy-btn shrink-0 px-3 py-1.5 rounded-lg bg-slatex-100 hover:bg-slatex-200 text-navy-950 text-xs font-semibold transition"
+              >
+                Copy
+              </button>
+            </div>
+
+            <!-- Copy All Summary Button -->
+            <button
+              id="copy-all-btn"
+              type="button"
+              class="w-full px-4 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-sm font-semibold transition"
+            >
+              Copy All Contact Info
+            </button>
+          </div>
+
+          <!-- Quick Inquiry Builder -->
+          <div class="lg:col-span-7 rounded-2xl bg-slatex-50 border border-slatex-200 p-6">
+            <h3 class="text-base font-semibold text-navy-950 mb-1">Quick Inquiry &amp; Outreach Helper</h3>
+            <p class="text-xs sm:text-sm text-slatex-600 mb-4">
+              Draft a clean message for internships, project collaborations, or roles, then copy it or open your mail client.
+            </p>
+
+            <form id="inquiry-form" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="sender-name" class="block text-xs font-semibold text-navy-950 mb-1">
+                    Your Name
+                  </label>
+                  <input
+                    id="sender-name"
+                    name="sender-name"
+                    type="text"
+                    placeholder="e.g., Alex Santos"
+                    class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slatex-300 text-sm text-navy-950 placeholder:text-slatex-400"
+                  />
+                </div>
+                <div>
+                  <label for="inquiry-topic" class="block text-xs font-semibold text-navy-950 mb-1">
+                    Topic
+                  </label>
+                  <select
+                    id="inquiry-topic"
+                    name="inquiry-topic"
+                    class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slatex-300 text-sm text-navy-950"
+                  >
+                    <option value="Software & Automation">Software &amp; Workflow Automation</option>
+                    <option value="Brand, Media & Hosting">Brand, Media &amp; Hosting</option>
+                    <option value="Internship Opportunity">Internship Opportunity</option>
+                    <option value="Project Collaboration">Project Collaboration</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="inquiry-message" class="block text-xs font-semibold text-navy-950 mb-1">
+                  Message
+                </label>
+                <textarea
+                  id="inquiry-message"
+                  name="inquiry-message"
+                  rows="4"
+                  placeholder="Share a quick note about the role, timeline, or project..."
+                  class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-slatex-300 text-sm text-navy-950 placeholder:text-slatex-400"
+                ></textarea>
+              </div>
+
+              <div class="flex flex-col sm:flex-row gap-3">
+                <button
+                  id="copy-draft-btn"
+                  type="button"
+                  class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-white hover:bg-slatex-100 text-navy-950 border border-slatex-300 text-sm font-semibold transition"
+                >
+                  Copy Draft Message
+                </button>
+                <button
+                  id="send-mailto-btn"
+                  type="submit"
+                  class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-accent-700 hover:bg-accent-600 text-white text-sm font-semibold transition"
+                >
+                  Open in Email App
+                </button>
+              </div>
+            </form>
+
+            <!-- Accessible Feedback Banner (replaces alert/confirm) -->
+            <div
+              id="status-banner"
+              role="status"
+              aria-live="polite"
+              class="hidden mt-4 px-4 py-3 rounded-xl text-xs sm:text-sm font-medium border"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-navy-950 text-slatex-300 py-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+      <p>
+        © <span id="current-year">2026</span> Francis Matthew Gamboa Adriano · Manila, Philippines
+      </p>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="#projects" class="hover:text-white transition">Projects</a>
+        <a href="#experience" class="hover:text-white transition">Experience</a>
+        <a href="#skills-education" class="hover:text-white transition">Skills &amp; Education</a>
+        <a href="#contact" class="hover:text-white transition">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // Set copyright year dynamically while keeping 2026 as default fallback
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        const nowYear = new Date().getFullYear();
+        yearEl.textContent = String(Math.max(2026, nowYear));
+      }
+
+      // Mobile navigation drawer toggle
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileNav = document.getElementById('mobile-nav');
+      const iconOpen = document.getElementById('icon-open');
+      const iconClose = document.getElementById('icon-close');
+
+      if (mobileBtn && mobileNav && iconOpen && iconClose) {
+        mobileBtn.addEventListener('click', function () {
+          const expanded = mobileBtn.getAttribute('aria-expanded') === 'true';
+          mobileBtn.setAttribute('aria-expanded', String(!expanded));
+          mobileNav.classList.toggle('hidden', expanded);
+          iconOpen.classList.toggle('hidden', !expanded);
+          iconClose.classList.toggle('hidden', expanded);
+        });
+
+        // Close mobile drawer when any navigation link is tapped
+        document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileBtn.setAttribute('aria-expanded', 'false');
+            mobileNav.classList.add('hidden');
+            iconOpen.classList.remove('hidden');
+            iconClose.classList.add('hidden');
+          });
+        });
+      }
+
+      // Project category filtering
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const projectCards = document.querySelectorAll('.project-card');
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const selected = btn.getAttribute('data-filter') || 'all';
+
+          filterButtons.forEach(function (b) {
+            const isActive = b === btn;
+            b.setAttribute('aria-pressed', String(isActive));
+            if (isActive) {
+              b.className = 'filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-navy-900 text-white transition';
+            } else {
+              b.className = 'filter-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium bg-white text-slatex-700 border border-slatex-300 hover:bg-slatex-100 transition';
+            }
+          });
+
+          projectCards.forEach(function (card) {
+            const categories = (card.getAttribute('data-categories') || '').split(/\s+/);
+            const matches = selected === 'all' || categories.includes(selected);
+            card.classList.toggle('hidden', !matches);
+          });
+        });
+      });
+
+      // Accessible status banner helper (no alert/confirm)
+      const statusBanner = document.getElementById('status-banner');
+      let bannerTimeout = null;
+
+      function showStatus(message, isError) {
+        if (!statusBanner) return;
+        statusBanner.textContent = message;
+        statusBanner.classList.remove('hidden');
+        statusBanner.className = isError
+          ? 'mt-4 px-4 py-3 rounded-xl text-xs sm:text-sm font-medium border bg-red-50 text-red-800 border-red-200'
+          : 'mt-4 px-4 py-3 rounded-xl text-xs sm:text-sm font-medium border bg-emerald-50 text-emerald-900 border-emerald-200';
+
+        if (bannerTimeout) {
+          window.clearTimeout(bannerTimeout);
+        }
+        bannerTimeout = window.setTimeout(function () {
+          statusBanner.classList.add('hidden');
+        }, 4500);
+      }
+
+      // Copy text helper using execCommand fallback for sandboxed/iframe contexts
+      function copyTextToClipboard(text, label) {
+        if (!text) return;
+        try {
+          const tempInput = document.createElement('textarea');
+          tempInput.value = text;
+          tempInput.setAttribute('readonly', '');
+          tempInput.style.position = 'fixed';
+          tempInput.style.left = '-9999px';
+          document.body.appendChild(tempInput);
+          tempInput.select();
+          const copied = document.execCommand('copy');
+          document.body.removeChild(tempInput);
+
+          if (copied) {
+            showStatus(label + ' copied to clipboard.', false);
+          } else {
+            showStatus('Unable to copy automatically. Please select and copy manually.', true);
+          }
+        } catch (err) {
+          showStatus('Unable to copy automatically. Please select and copy manually.', true);
+        }
+      }
+
+      // Individual copy buttons
+      document.querySelectorAll('.copy-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const targetId = btn.getAttribute('data-copy-target');
+          const label = btn.getAttribute('data-copy-label') || 'Text';
+          const targetEl = targetId ? document.getElementById(targetId) : null;
+          if (targetEl) {
+            copyTextToClipboard((targetEl.textContent || '').trim(), label);
+          }
+        });
+      });
+
+      // Copy all contact details button
+      const copyAllBtn = document.getElementById('copy-all-btn');
+      if (copyAllBtn) {
+        copyAllBtn.addEventListener('click', function () {
+          const email = (document.getElementById('contact-email')?.textContent || '').trim();
+          const phone = (document.getElementById('contact-phone')?.textContent || '').trim();
+          const github = (document.getElementById('contact-github')?.textContent || '').trim();
+          const combined = [
+            'Francis Matthew Gamboa Adriano',
+            'Email: ' + email,
+            'Phone: ' + phone,
+            'GitHub: ' + github,
+          ].join('\n');
+          copyTextToClipboard(combined, 'All contact details');
+        });
+      }
+
+      // Inquiry draft builder
+      const inquiryForm = document.getElementById('inquiry-form');
+      const copyDraftBtn = document.getElementById('copy-draft-btn');
+
+      function buildDraftText() {
+        const sender = (document.getElementById('sender-name')?.value || '').trim();
+        const topic = (document.getElementById('inquiry-topic')?.value || 'Inquiry').trim();
+        const message = (document.getElementById('inquiry-message')?.value || '').trim();
+
+        const greeting = sender ? 'Hi Francis (' + sender + '),' : 'Hi Francis,';
+        const body = message || 'I came across your portfolio and wanted to connect regarding ' + topic + '.';
+        return greeting + '\n\nTopic: ' + topic + '\n\n' + body;
+      }
+
+      if (copyDraftBtn) {
+        copyDraftBtn.addEventListener('click', function () {
+          copyTextToClipboard(buildDraftText(), 'Draft message');
+        });
+      }
+
+      if (inquiryForm) {
+        inquiryForm.addEventListener('submit', function (event) {
+          event.preventDefault();
+          const topic = (document.getElementById('inquiry-topic')?.value || 'Portfolio Inquiry').trim();
+          const draft = buildDraftText();
+          const mailtoUrl =
+            'mailto:fmgadriano30@gmail.com?subject=' +
+            encodeURIComponent('Portfolio Inquiry: ' + topic) +
+            '&body=' +
+            encodeURIComponent(draft);
+
+          try {
+            window.location.href = mailtoUrl;
+            showStatus('Opening your email client with the inquiry draft.', false);
+          } catch (err) {
+            showStatus('Could not open email client automatically. Use "Copy Draft Message" instead.', true);
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
